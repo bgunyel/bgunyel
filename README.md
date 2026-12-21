@@ -45,19 +45,7 @@ That last one turned out to be the same bug at three levels of the same pipeline
 
 ## Other Projects
 
-**LLM and agent systems**
-
-- [ai-common](https://github.com/bgunyel/ai-common) — shared infrastructure: one interface across LLM providers, reusable graph components. The library the rest are built on.
-- [RAGNAR](https://github.com/bgunyel/ragnar) — business intelligence agent with a database-first architecture. LangGraph, Supabase, FastAPI, LangSmith.
-- [business-researcher](https://github.com/bgunyel/business-researcher) — company and professional research with structured output validation. LangChain, Pydantic, Tavily.
-- [deep-sage](https://github.com/bgunyel/deep-sage) — long-form research reports via a plan-distribute-collect-combine workflow.
-- [summary-writer](https://github.com/bgunyel/summary-writer) — topic summaries through an iterative generate-evaluate loop.
-- [auto-company](https://github.com/bgunyel/auto-company) — company analysis over SEC EDGAR filings. In development.
-
-**Earlier work**
-
-- [electricity-load-forecasting](https://github.com/bgunyel/electricity-load-forecasting) — electricity demand forecasting, classical and deep learning approaches.
-- [nlp-fun](https://github.com/bgunyel/nlp-fun) · [cv-fun](https://github.com/bgunyel/cv-fun) — exploration repositories from NLP and computer vision work.
+- [ai-common](https://github.com/bgunyel/ai-common) — shared infrastructure: one interface across LLM providers, reusable graph components.
 
 ---
 
